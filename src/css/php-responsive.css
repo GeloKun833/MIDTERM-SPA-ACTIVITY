@@ -1,0 +1,869 @@
+/* Enhanced Responsive Design */
+/* This file contains additional responsive enhancements and modern UI elements */
+
+/* Mobile Navigation Fixes - Removed duplicate styles to avoid conflicts */
+
+/* Enhanced Form Responsiveness */
+@media (max-width: 768px) {
+    .form-container,
+    .reservation-form,
+    .feedback-form,
+    .catering-form {
+        margin: 0 16px;
+        padding: 32px 24px;
+    }
+    
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 14px 18px;
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+    
+    .btn {
+        padding: 16px 28px;
+        font-size: 1rem;
+        min-height: 52px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-container,
+    .reservation-form,
+    .feedback-form,
+    .catering-form {
+        margin: 0 12px;
+        padding: 24px 20px;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 12px 16px;
+        font-size: 16px;
+    }
+    
+    .btn {
+        padding: 14px 24px;
+        font-size: 0.95rem;
+        min-height: 48px;
+    }
+}
+
+/* Enhanced Hero Section Responsiveness */
+@media (max-width: 768px) {
+    .hero {
+        padding: 120px 20px 80px;
+        text-align: center;
+        height: auto;
+        min-height: 100vh;
+        background-attachment: scroll; /* Fix for mobile */
+    }
+    
+    .hero h1 {
+        font-size: clamp(2.5rem, 12vw, 3.5rem);
+        margin-bottom: 24px;
+        line-height: 1.2;
+    }
+    
+    .hero p {
+        font-size: clamp(1.1rem, 4vw, 1.3rem);
+        margin-bottom: 32px;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 1.6;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        width: 100%;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 300px;
+        padding: 18px 24px;
+    }
+    
+    .hero-scroll-indicator {
+        bottom: 1rem;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 100px 16px 60px;
+    }
+    
+    .hero h1 {
+        font-size: clamp(2rem, 10vw, 3rem);
+    }
+    
+    .hero p {
+        font-size: clamp(1rem, 3.5vw, 1.2rem);
+    }
+    
+    .hero-buttons .btn {
+        padding: 16px 20px;
+        font-size: 1rem;
+    }
+}
+
+/* Enhanced Section Responsiveness */
+@media (max-width: 768px) {
+    section {
+        padding: 60px 0;
+    }
+    
+    .container {
+        padding: 0 20px;
+    }
+    
+    h1 {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+    }
+    
+    h2 {
+        font-size: clamp(1.8rem, 6vw, 2.8rem);
+    }
+    
+    h3 {
+        font-size: clamp(1.4rem, 4vw, 2.2rem);
+    }
+    
+    .page-content {
+        padding-top: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    section {
+        padding: 50px 0;
+    }
+    
+    .container {
+        padding: 0 16px;
+    }
+    
+    h1 {
+        font-size: clamp(1.8rem, 7vw, 3rem);
+    }
+    
+    h2 {
+        font-size: clamp(1.6rem, 5vw, 2.5rem);
+    }
+    
+    h3 {
+        font-size: clamp(1.3rem, 3.5vw, 2rem);
+    }
+    
+    .page-content {
+        padding-top: 80px;
+    }
+}
+
+/* Enhanced Card Responsiveness */
+@media (max-width: 768px) {
+    .feature-card,
+    .menu-item,
+    .info-card,
+    .method-card,
+    .testimonial-card {
+        padding: 24px 20px;
+        margin: 0 16px 20px;
+    }
+    
+    .features,
+    .menu-items,
+    .info-grid,
+    .methods-grid,
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 0 16px;
+    }
+    
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .about-text {
+        order: 1;
+    }
+    
+    .about-image {
+        order: 2;
+    }
+    
+    .about-image img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .feature-card,
+    .menu-item,
+    .info-card,
+    .method-card,
+    .testimonial-card {
+        padding: 20px 16px;
+        margin: 0 12px 16px;
+    }
+    
+    .features,
+    .menu-items,
+    .info-grid,
+    .methods-grid,
+    .testimonials-grid {
+        gap: 20px;
+        padding: 0 12px;
+    }
+}
+
+/* Enhanced Footer Responsiveness */
+@media (max-width: 768px) {
+    footer {
+        padding: 60px 0 30px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+        padding: 0 20px;
+    }
+    
+    .footer-social {
+        align-items: center;
+    }
+    
+    .footer-social .social-links {
+        justify-content: center;
+    }
+    
+    .newsletter-container {
+        padding: 0 20px;
+        text-align: center;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+    }
+    
+    .newsletter-form input,
+    .newsletter-form button {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .footer-bottom {
+        text-align: center;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-content {
+        padding: 0 16px;
+        gap: 32px;
+    }
+    
+    .newsletter-container {
+        padding: 0 16px;
+    }
+    
+    .footer-social a {
+        width: 48px;
+        height: 48px;
+    }
+    
+    .footer-bottom {
+        padding: 0 16px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Enhanced Search and Filter Responsiveness */
+@media (max-width: 768px) {
+    .search-filter-section {
+        padding: 3rem 0;
+    }
+    
+    .search-container {
+        padding: 0 20px;
+        margin-bottom: 2rem;
+    }
+    
+    .search-bar input {
+        padding: 18px 18px 18px 56px;
+        font-size: 16px;
+    }
+    
+    .search-bar i {
+        left: 20px;
+        font-size: 1.2rem;
+    }
+    
+    .category-filter {
+        gap: 12px;
+        padding: 0 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .filter-btn {
+        padding: 14px 20px;
+        font-size: 0.95rem;
+        min-width: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .search-filter-section {
+        padding: 2rem 0;
+    }
+    
+    .search-container {
+        padding: 0 16px;
+        margin-bottom: 1.5rem;
+    }
+    
+    .search-bar input {
+        padding: 16px 16px 16px 52px;
+        font-size: 16px;
+    }
+    
+    .search-bar i {
+        left: 18px;
+        font-size: 1.1rem;
+    }
+    
+    .category-filter {
+        padding: 0 16px;
+        gap: 10px;
+    }
+    
+    .filter-btn {
+        padding: 12px 18px;
+        font-size: 0.9rem;
+        min-width: 100px;
+    }
+}
+
+/* Enhanced Animation Responsiveness */
+@media (max-width: 768px) {
+    .fade-in-up,
+    .fade-in-left,
+    .fade-in-right,
+    .scale-in,
+    .slide-in-bottom {
+        animation-duration: 0.6s;
+    }
+    
+    .feature-card:nth-child(1).animate,
+    .feature-card:nth-child(2).animate,
+    .feature-card:nth-child(3).animate {
+        transition-delay: 0.1s;
+    }
+    
+    .menu-item:nth-child(1).animate,
+    .menu-item:nth-child(2).animate,
+    .menu-item:nth-child(3).animate,
+    .menu-item:nth-child(4).animate,
+    .menu-item:nth-child(5).animate,
+    .menu-item:nth-child(6).animate {
+        transition-delay: 0.1s;
+    }
+}
+
+/* Enhanced Touch Interactions */
+@media (hover: none) and (pointer: coarse) {
+    .btn:hover,
+    .nav-links a:hover,
+    .feature-card:hover,
+    .menu-item:hover,
+    .info-card:hover,
+    .method-card:hover,
+    .testimonial-card:hover {
+        transform: none;
+    }
+    
+    .btn:active,
+    .nav-links a:active,
+    .feature-card:active,
+    .menu-item:active,
+    .info-card:active,
+    .method-card:active,
+    .testimonial-card:active {
+        transform: scale(0.98);
+    }
+    
+    .search-bar input:focus,
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        transform: none;
+    }
+}
+
+/* Additional Mobile Touch Optimizations */
+@media (max-width: 768px) {
+    /* Better touch feedback */
+    .btn:active,
+    .nav-links a:active {
+        background: var(--primary);
+        color: var(--white);
+        transform: scale(0.95);
+    }
+    
+    /* Improve form touch experience */
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        border-width: 3px;
+        box-shadow: 0 0 0 6px rgba(111, 78, 55, 0.15);
+    }
+    
+    /* Better mobile scrolling */
+    .nav-links {
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+    
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+/* Enhanced Loading States for Mobile */
+@media (max-width: 768px) {
+    .loading::after {
+        width: 24px;
+        height: 24px;
+        margin: -12px 0 0 -12px;
+        border-width: 3px;
+    }
+    
+    .loading-spinner {
+        width: 60px;
+        height: 60px;
+        border-width: 5px;
+    }
+}
+
+/* Enhanced Toast Notifications for Mobile */
+@media (max-width: 768px) {
+    .toast {
+        right: 16px;
+        left: 16px;
+        max-width: none;
+        transform: translateY(-150px);
+        top: 100px;
+    }
+    
+    .toast.show {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .toast {
+        right: 12px;
+        left: 12px;
+        top: 80px;
+        padding: 16px 20px;
+    }
+}
+
+/* Enhanced Print Styles */
+@media print {
+    .nav-links,
+    .menu-icon,
+    .search-filter-section,
+    .category-filter,
+    .toast,
+    .loading-overlay,
+    .btn {
+        display: none !important;
+    }
+    
+    .container {
+        max-width: none;
+        padding: 0;
+    }
+    
+    section {
+        padding: 20px 0;
+        page-break-inside: avoid;
+    }
+    
+    .form-container,
+    .reservation-form,
+    .feedback-form,
+    .catering-form {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        padding: 20px;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        border: 1px solid #ccc;
+        background: white;
+    }
+}
+
+/* Enhanced Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .btn::before,
+    .nav-links a::after,
+    .nav-links a::before {
+        display: none;
+    }
+}
+
+/* Additional Mobile Optimizations */
+@media (max-width: 768px) {
+    /* Improve touch targets */
+    .btn, .nav-links a {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    /* Better spacing for mobile */
+    section {
+        padding: 60px 0;
+    }
+    
+    /* Improve card layouts on mobile */
+    .feature-card,
+    .testimonial-card {
+        text-align: center;
+    }
+    
+    /* Better form layout on mobile */
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Even better spacing for small mobile */
+    section {
+        padding: 50px 0;
+    }
+    
+    .form-grid {
+        gap: 16px;
+    }
+    
+    /* Improve button spacing */
+    .btn + .btn {
+        margin-top: 12px;
+    }
+}
+
+/* Enhanced High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --primary: #000000;
+        --secondary: #333333;
+        --accent: #000000;
+        --gray-50: #ffffff;
+        --gray-100: #f0f0f0;
+        --gray-200: #e0e0e0;
+        --gray-300: #c0c0c0;
+        --gray-400: #808080;
+        --gray-500: #606060;
+        --gray-600: #404040;
+        --gray-700: #202020;
+        --gray-800: #000000;
+        --gray-900: #000000;
+        --white: #ffffff;
+    }
+    
+    .btn,
+    .nav-links a.active,
+    .filter-btn.active {
+        border: 2px solid var(--primary);
+    }
+    
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus,
+    .search-bar input:focus {
+        border-width: 3px;
+    }
+}
+
+/* Mobile Accessibility Improvements */
+@media (max-width: 768px) {
+    /* Better focus indicators for mobile */
+    .btn:focus,
+    .nav-links a:focus,
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        outline: 3px solid var(--primary);
+        outline-offset: 2px;
+    }
+    
+    /* Improve text readability on mobile */
+    .hero h1,
+    .hero p {
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+    }
+    
+    /* Better mobile navigation accessibility */
+    .nav-links a {
+        position: relative;
+    }
+    
+    .nav-links a:focus::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        border: 2px solid var(--primary);
+        border-radius: 16px;
+        pointer-events: none;
+    }
+}
+
+/* Enhanced Cart Count Responsiveness */
+@media (max-width: 768px) {
+    .cart-count {
+        font-size: 0.7rem;
+        padding: 0.15rem 0.4rem;
+        min-width: 18px;
+        margin-left: 0.3rem;
+    }
+    
+    .nav-links .btn-secondary {
+        font-size: 0.9rem;
+        padding: 0.5rem 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .cart-count {
+        font-size: 0.65rem;
+        padding: 0.1rem 0.35rem;
+        min-width: 16px;
+        margin-left: 0.25rem;
+    }
+}
+
+/* Additional Mobile Optimizations */
+@media (max-width: 768px) {
+    /* Improve button touch targets */
+    .btn, .nav-links a {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    /* Better spacing for mobile */
+    .hero-buttons {
+        margin-top: 2rem;
+    }
+    
+    /* Improve form layout on mobile */
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+    
+    /* Better testimonial cards on mobile */
+    .testimonial-card {
+        text-align: center;
+    }
+    
+    /* Improve about section on mobile */
+    .about-section {
+        padding: 60px 0;
+    }
+    
+    .about-content {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Even better spacing for small mobile */
+    .hero-buttons {
+        margin-top: 1.5rem;
+    }
+    
+    .form-group {
+        margin-bottom: 1.25rem;
+    }
+    
+    .about-section {
+        padding: 50px 0;
+    }
+    
+    .about-content {
+        gap: 1.5rem;
+    }
+}
+
+/* Landscape mobile optimizations */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        min-height: 100vh;
+        padding: 80px 20px 60px;
+    }
+    
+    .nav-links {
+        padding: 60px 20px 20px;
+    }
+    
+    .hero h1 {
+        font-size: clamp(2rem, 8vw, 3rem);
+        margin-bottom: 16px;
+    }
+    
+    .hero p {
+        font-size: clamp(1rem, 3vw, 1.2rem);
+        margin-bottom: 24px;
+    }
+    
+    .hero-buttons {
+        margin-top: 1.5rem;
+    }
+}
+
+/* Very small mobile devices */
+@media (max-width: 360px) {
+    .container {
+        padding: 0 12px;
+    }
+    
+    .hero {
+        padding: 80px 12px 50px;
+    }
+    
+    .hero h1 {
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+    }
+    
+    .hero p {
+        font-size: clamp(0.9rem, 3vw, 1.1rem);
+    }
+    
+    .btn {
+        padding: 14px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .feature-card,
+    .testimonial-card {
+        padding: 16px 12px;
+        margin: 0 8px 12px;
+    }
+}
+
+/* Additional Mobile Landscape Optimizations */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        min-height: 100vh;
+        padding: 60px 20px 40px;
+    }
+    
+    .nav-links {
+        padding: 40px 20px 20px;
+    }
+    
+    .hero h1 {
+        font-size: clamp(1.8rem, 6vw, 2.5rem);
+        margin-bottom: 12px;
+    }
+    
+    .hero p {
+        font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+        margin-bottom: 20px;
+    }
+    
+    .hero-buttons {
+        margin-top: 1rem;
+    }
+    
+    .featured,
+    .about-section,
+    .testimonials,
+    .cta-section,
+    .reservation-section {
+        padding: 40px 0;
+    }
+}
+
+/* Mobile Performance Optimizations */
+@media (max-width: 768px) {
+    /* Reduce animations on mobile for better performance */
+    .btn::before,
+    .nav-links a::after,
+    .nav-links a::before {
+        transition-duration: 0.2s;
+    }
+    
+    /* Optimize shadows for mobile */
+    .feature-card,
+    .testimonial-card {
+        box-shadow: var(--shadow-md);
+    }
+    
+    .feature-card:hover,
+    .testimonial-card:hover {
+        box-shadow: var(--shadow-lg);
+        transform: translateY(-4px);
+    }
+}
+
+/* Mobile Device Class Styles */
+.mobile-device {
+    /* Optimize for mobile devices */
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.mobile-device .btn:active,
+.mobile-device .nav-links a:active {
+    transform: scale(0.98);
+}
+
+.mobile-device .feature-card:active,
+.mobile-device .testimonial-card:active {
+    transform: scale(0.99);
+}
