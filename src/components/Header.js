@@ -9,6 +9,11 @@ const Header = () => {
     // Close menu when route changes
     setIsMenuOpen(false);
     document.body.classList.remove('menu-open');
+    
+    // Cleanup function
+    return () => {
+      document.body.classList.remove('menu-open');
+    };
   }, [location.pathname]);
 
   const toggleMenu = () => {

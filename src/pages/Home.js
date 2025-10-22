@@ -18,22 +18,22 @@ const Home = () => {
       </section>
 
       {/* Featured Section */}
-      <section className="featured">
+      <section className="featured" style={{display: 'block', visibility: 'visible', opacity: 1}}>
         <div className="container">
-          <h2>Why Choose Us</h2>
-          <div className="features">
-            <div className="feature-card">
-              <i className="fas fa-coffee"></i>
+          <h2 style={{display: 'block', visibility: 'visible', opacity: 1}}>Why Choose Us</h2>
+          <div className="features" style={{display: 'grid', visibility: 'visible', opacity: 1}}>
+            <div className="feature-card" style={{display: 'flex', visibility: 'visible', opacity: 1}}>
+              <i className="fas fa-coffee" style={{display: 'block'}}></i>
               <h3>Premium Quality</h3>
               <p>We source only the finest coffee beans from sustainable farms, ensuring every cup delivers exceptional flavor and aroma.</p>
             </div>
-            <div className="feature-card">
-              <i className="fas fa-award"></i>
+            <div className="feature-card" style={{display: 'flex', visibility: 'visible', opacity: 1}}>
+              <i className="fas fa-award" style={{display: 'block'}}></i>
               <h3>Expert Baristas</h3>
               <p>Our skilled baristas craft each cup with precision and care, turning coffee brewing into an art form.</p>
             </div>
-            <div className="feature-card">
-              <i className="fas fa-heart"></i>
+            <div className="feature-card" style={{display: 'flex', visibility: 'visible', opacity: 1}}>
+              <i className="fas fa-heart" style={{display: 'block'}}></i>
               <h3>Community Focus</h3>
               <p>We're more than a coffee shop - we're a community hub where friendships are made and memories are created.</p>
             </div>
